@@ -1,0 +1,176 @@
+{
+  "batchId": "batch-1",
+  "examTitle": "Data Science Examination (Anna University CC BY 4.0 Sample)",
+  "scriptsCount": 1,
+  "activeCalibrationRules": [
+    {
+      "id": "CAL-001",
+      "rule": "On 2-mark Short_Answer questions, award 0.5 partial credit when the student mentions a relevant core concept or keyword even if the full explanation is incomplete.",
+      "sourceBatch": "batch-1",
+      "recordedAt": "2026-12-18"
+    }
+  ],
+  "lowestScoringQuestions": [
+    {
+      "questionId": "Q1",
+      "type": "MCQ",
+      "prompt": "Which of the following is an assumption of Linear Regression? (A. High multicollinearity | B. Little or no autocorrelation | C. Heteroscedasticity | D. All of the mentioned)",
+      "maxMarks": 1,
+      "averageMark": 0,
+      "averagePct": 0,
+      "missedCount": 1,
+      "sampleMisconceptions": [
+        {
+          "evidence": "1. D",
+          "reason": "The correct answer is B. The student selected D.",
+          "mark": 0
+        }
+      ]
+    },
+    {
+      "questionId": "Q3",
+      "type": "MCQ",
+      "prompt": "Which distance metric is specifically used for categorical variables or strings of equal length? (A. Hamming Distance | B. Euclidean Distance | C. Manhattan Distance | D. Minkowski Distance)",
+      "maxMarks": 1,
+      "averageMark": 0,
+      "averagePct": 0,
+      "missedCount": 1,
+      "sampleMisconceptions": [
+        {
+          "evidence": "3. B",
+          "reason": "The correct answer is A. The student selected B.",
+          "mark": 0
+        }
+      ]
+    },
+    {
+      "questionId": "Q4",
+      "type": "MCQ",
+      "prompt": "Supervised learning can be split into which two main categories? (A. Classification | B. Regression | C. Both A & B | D. None of the mentioned)",
+      "maxMarks": 1,
+      "averageMark": 0,
+      "averagePct": 0,
+      "missedCount": 1,
+      "sampleMisconceptions": [
+        {
+          "evidence": "4. A",
+          "reason": "The correct answer is C. The student selected A.",
+          "mark": 0
+        }
+      ]
+    },
+    {
+      "questionId": "Q6",
+      "type": "MCQ",
+      "prompt": "The process of combining multiple classifiers to improve prediction (e.g., Bagging or Boosting) is called: (A. Voting | B. Clustering | C. Dimensionality Reduction | D. Feature Engineering)",
+      "maxMarks": 1,
+      "averageMark": 0,
+      "averagePct": 0,
+      "missedCount": 1,
+      "sampleMisconceptions": [
+        {
+          "evidence": "6. B",
+          "reason": "The correct answer is A. The student selected B.",
+          "mark": 0
+        }
+      ]
+    },
+    {
+      "questionId": "Q7",
+      "type": "MCQ",
+      "prompt": "In a Confusion Matrix, what is the value of the error for a perfect classifier? (A. Zero | B. One | C. 0.5 | D. Depends on the dataset)",
+      "maxMarks": 1,
+      "averageMark": 0,
+      "averagePct": 0,
+      "missedCount": 1,
+      "sampleMisconceptions": [
+        {
+          "evidence": "7. B",
+          "reason": "The correct answer is A. The student selected B.",
+          "mark": 0
+        }
+      ]
+    },
+    {
+      "questionId": "Q8",
+      "type": "MCQ",
+      "prompt": "Which visualization tool is most effective for identifying correlations between two continuous variables? (A. Bar Chart | B. Box Plot | C. Scatter Plot | D. Histogram)",
+      "maxMarks": 1,
+      "averageMark": 0,
+      "averagePct": 0,
+      "missedCount": 1,
+      "sampleMisconceptions": [
+        {
+          "evidence": "8. D",
+          "reason": "The correct answer is C. The student selected D.",
+          "mark": 0
+        }
+      ]
+    },
+    {
+      "questionId": "Q9",
+      "type": "MCQ",
+      "prompt": "In a scatter plot, individual data observations are represented as: (A. Points | B. Lines | C. Bars | D. Areas)",
+      "maxMarks": 1,
+      "averageMark": 0,
+      "averagePct": 0,
+      "missedCount": 1,
+      "sampleMisconceptions": [
+        {
+          "evidence": "9. D",
+          "reason": "The correct answer is A. The student selected D.",
+          "mark": 0
+        }
+      ]
+    },
+    {
+      "questionId": "Q10",
+      "type": "MCQ",
+      "prompt": "Which measure of central tendency is most sensitive to outliers? (A. Median | B. Mean | C. Mode | D. Range)",
+      "maxMarks": 1,
+      "averageMark": 0,
+      "averagePct": 0,
+      "missedCount": 1,
+      "sampleMisconceptions": [
+        {
+          "evidence": "10. D",
+          "reason": "The correct answer is B. The student selected D.",
+          "mark": 0
+        }
+      ]
+    },
+    {
+      "questionId": "Q20",
+      "type": "MCQ",
+      "prompt": "In Support Vector Machines (SVM), the data points closest to the hyperplane that help define the margin are called: (A. Outliers | B. Support vectors | C. Clusters | D. Centroids)",
+      "maxMarks": 1,
+      "averageMark": 0,
+      "averagePct": 0,
+      "missedCount": 1,
+      "sampleMisconceptions": [
+        {
+          "evidence": "20. C",
+          "reason": "The correct answer is B. The student selected C.",
+          "mark": 0
+        }
+      ]
+    },
+    {
+      "questionId": "Q22",
+      "type": "Short_Answer",
+      "prompt": "Evaluation Case Study: A model (M1) achieves 99% accuracy on the training set but only 30% accuracy on the testing set. What is happening to this model?",
+      "maxMarks": 2,
+      "averageMark": 0,
+      "averagePct": 0,
+      "missedCount": 1,
+      "sampleMisconceptions": [
+        {
+          "evidence": "This model doesn't have high accuracy, so it needs better training dataset.",
+          "reason": "The student fails to identify the concept of overfitting and provides an incorrect explanation.",
+          "mark": 0
+        }
+      ]
+    }
+  ],
+  "unresolvedMediumFlags": []
+}

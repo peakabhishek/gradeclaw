@@ -1,0 +1,144 @@
+{
+  "batchId": "batch-2",
+  "examTitle": "Data Science Examination (Anna University CC BY 4.0 Sample)",
+  "scriptsCount": 1,
+  "activeCalibrationRules": [
+    {
+      "id": "CAL-001",
+      "rule": "On 2-mark Short_Answer questions, award 0.5 partial credit when the student mentions a relevant core concept or keyword even if the full explanation is incomplete.",
+      "sourceBatch": "batch-1",
+      "recordedAt": "2026-12-18"
+    }
+  ],
+  "lowestScoringQuestions": [
+    {
+      "questionId": "Q1",
+      "type": "MCQ",
+      "prompt": "Which of the following is an assumption of Linear Regression? (A. High multicollinearity | B. Little or no autocorrelation | C. Heteroscedasticity | D. All of the mentioned)",
+      "maxMarks": 1,
+      "averageMark": 0,
+      "averagePct": 0,
+      "missedCount": 1,
+      "sampleMisconceptions": [
+        {
+          "evidence": "D) All of the mentioned",
+          "reason": "The student selected D, but the correct answer is B.",
+          "mark": 0
+        }
+      ]
+    },
+    {
+      "questionId": "Q33",
+      "type": "Short_Answer",
+      "prompt": "Define Gradient Descent.",
+      "maxMarks": 2,
+      "averageMark": 0,
+      "averagePct": 0,
+      "missedCount": 1,
+      "sampleMisconceptions": [
+        {
+          "evidence": "Gradient decent is a method to find or visualize our data based on their color.",
+          "reason": "The student's definition is incorrect.",
+          "mark": 0
+        }
+      ]
+    },
+    {
+      "questionId": "Q30",
+      "type": "Short_Answer",
+      "prompt": "How are continuous attributes discretized? Give an example.",
+      "maxMarks": 2,
+      "averageMark": 0.5,
+      "averagePct": 25,
+      "missedCount": 1,
+      "sampleMisconceptions": [
+        {
+          "evidence": "The continuous attribute are discretized by converting it to interger type.",
+          "reason": "The student mentions converting to integer type, which is a minimal relevant mention of discretization.",
+          "mark": 0.5
+        }
+      ]
+    },
+    {
+      "questionId": "Q35",
+      "type": "Short_Answer",
+      "prompt": "Explain how the Radial Basis Function (RBF) Kernel works in SVM.",
+      "maxMarks": 2,
+      "averageMark": 0.5,
+      "averagePct": 25,
+      "missedCount": 1,
+      "sampleMisconceptions": [
+        {
+          "evidence": "RFK work in SVM is to find the best or Maximume Margin Hyperplan (MMH) by using Randial Basis.",
+          "reason": "The student mentions the goal (MMH) and the use of Radial Basis, which is a relevant core concept.",
+          "mark": 0.5
+        }
+      ]
+    },
+    {
+      "questionId": "Q22",
+      "type": "Short_Answer",
+      "prompt": "Evaluation Case Study: A model (M1) achieves 99% accuracy on the training set but only 30% accuracy on the testing set. What is happening to this model?",
+      "maxMarks": 2,
+      "averageMark": 1,
+      "averagePct": 50,
+      "missedCount": 1,
+      "sampleMisconceptions": [
+        {
+          "evidence": "This mean the model is: -During the pre-processing data, in splitting data into train and test set, it doesn't properly splitted... -This may cause the performance of the model since the test set are the data not balance... -Another reason, it might be have some outlines inside the test set that they haven't remove.",
+          "reason": "The student identifies the issue as overfitting/generalization failure, though the explanation focuses on data splitting and outliers rather than the model memorizing the training data. Partial credit awarded.",
+          "mark": 1
+        }
+      ]
+    },
+    {
+      "questionId": "Q29",
+      "type": "Short_Answer",
+      "prompt": "Why is Data Normalization required for the K-Nearest Neighbors (K-NN) algorithm?",
+      "maxMarks": 2,
+      "averageMark": 1,
+      "averagePct": 50,
+      "missedCount": 1,
+      "sampleMisconceptions": [
+        {
+          "evidence": "Normalization is required in K-NN because there a huge rank of data, so in order to view it on reprenset it is a smaller range we need to do the data pormalization to easy to find k value.",
+          "reason": "The student mentions the core concept that normalization is needed due to data range/scale, which is relevant to K-NN distance calculations.",
+          "mark": 1
+        }
+      ]
+    },
+    {
+      "questionId": "Q32",
+      "type": "Short_Answer",
+      "prompt": "Name three common Hyperparameters in Machine Learning algorithms.",
+      "maxMarks": 2,
+      "averageMark": 1,
+      "averagePct": 50,
+      "missedCount": 1,
+      "sampleMisconceptions": [
+        {
+          "evidence": "K value is a hyperparameters of k-means algorithm... interception is a hyperpameters in Linear regression algorithm",
+          "reason": "The student identifies K as a hyperparameter. Intercept is generally considered a parameter, not a hyperparameter, but K is correct.",
+          "mark": 1
+        }
+      ]
+    },
+    {
+      "questionId": "Q34",
+      "type": "Short_Answer",
+      "prompt": "Classifier Comparison: Compare three SVM classifiers based on their margins and boundaries.",
+      "maxMarks": 2,
+      "averageMark": 1,
+      "averagePct": 50,
+      "missedCount": 1,
+      "sampleMisconceptions": [
+        {
+          "evidence": "First classifiers has a good performance... Second classification is the worst... Third is a medium onesince it properly classified the dataset but has not have an optimal margin.",
+          "reason": "The student discusses performance based on margins and classification accuracy, which is relevant.",
+          "mark": 1
+        }
+      ]
+    }
+  ],
+  "unresolvedMediumFlags": []
+}

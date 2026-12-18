@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>GradeClaw Teacher Review Report — batch-2</title>
+  <style>
+    body { font-family: system-ui, -apple-system, sans-serif; max-width: 1040px; margin: 2rem auto; padding: 0 1.25rem; color: #1a1f2c; line-height: 1.5; }
+    h1, h2 { color: #0f172a; }
+    .meta { display: flex; flex-wrap: wrap; gap: 1rem; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 8px; padding: 0.9rem 1.1rem; margin-bottom: 1.5rem; }
+    table { width: 100%; border-collapse: collapse; margin: 1rem 0 2rem; font-size: 0.92rem; }
+    th, td { border: 1px solid #cbd5e1; padding: 0.55rem 0.7rem; text-align: left; vertical-align: top; }
+    th { background: #f1f5f9; }
+    .badge { display: inline-block; padding: 0.15rem 0.45rem; border-radius: 999px; font-size: 0.78rem; font-weight: 600; text-transform: uppercase; }
+    .badge.high { background: #fee2e2; color: #991b1b; }
+    .badge.medium { background: #fef3c7; color: #92400e; }
+    code { background: #f1f5f9; padding: 0.1rem 0.3rem; border-radius: 4px; }
+  </style>
+</head>
+<body>
+  <h1>GradeClaw Teacher Review Report</h1>
+  <div class="meta">
+    <div><strong>Batch:</strong> batch-2</div>
+    <div><strong>Exam:</strong> Data Science Examination (Anna University CC BY 4.0 Sample)</div>
+    <div><strong>Scripts:</strong> 1</div>
+    <div><strong>Model Calls:</strong> 2 / 20</div>
+    <div><strong>Est. Cost:</strong> $0.01205</div>
+    <div><strong>Audit Entries:</strong> 14</div>
+  </div>
+
+  <h2>Script Summary</h2>
+  <table>
+    <thead>
+      <tr><th>Script</th><th>Final Score</th><th>Model</th><th>Latency</th><th>Est. Cost</th><th>Calibration Rules Applied</th></tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><strong>Student_13</strong></td>
+        <td>40 / 50 (80.0%)</td>
+        <td>gemini-3.1-flash-lite</td>
+        <td>9846 ms</td>
+        <td>$0.00881</td>
+        <td>CAL-001</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <h2>Second-Pass Crosscheck &amp; Teacher Review Queue</h2>
+  <table>
+    <thead>
+      <tr><th>Flag</th><th>Priority</th><th>Pass 1</th><th>Pass 2</th><th>Flag Reasons</th><th>Status</th><th>Teacher Decision</th></tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><code>Student_13:Q30</code></td>
+        <td><span class="badge high">high</span></td>
+        <td>0.5/2 (conf 0.80)</td>
+        <td>0.5/2 (agree)</td>
+        <td>borderline partial credit (0.5/2); script total sum mismatch</td>
+        <td>approved</td>
+        <td>approve → <strong>0.5</strong> — Verified against scan and CAL-001.</td>
+      </tr>
+<tr>
+        <td><code>Student_13:Q29</code></td>
+        <td><span class="badge high">high</span></td>
+        <td>1/2 (conf 0.85)</td>
+        <td>1/2 (agree)</td>
+        <td>borderline partial credit (1/2); script total sum mismatch</td>
+        <td>approved</td>
+        <td>approve → <strong>1</strong> — Verified against scan and CAL-001.</td>
+      </tr>
+<tr>
+        <td><code>Student_13:Q32</code></td>
+        <td><span class="badge high">high</span></td>
+        <td>1/2 (conf 0.85)</td>
+        <td>1/2 (agree)</td>
+        <td>borderline partial credit (1/2); script total sum mismatch</td>
+        <td>approved</td>
+        <td>approve → <strong>1</strong> — Verified against scan and CAL-001.</td>
+      </tr>
+<tr>
+        <td><code>Student_13:Q34</code></td>
+        <td><span class="badge high">high</span></td>
+        <td>1/2 (conf 0.85)</td>
+        <td>1/2 (agree)</td>
+        <td>borderline partial credit (1/2); script total sum mismatch</td>
+        <td>approved</td>
+        <td>approve → <strong>1</strong> — Verified against scan and CAL-001.</td>
+      </tr>
+<tr>
+        <td><code>Student_13:Q35</code></td>
+        <td><span class="badge high">high</span></td>
+        <td>1/2 (conf 0.85)</td>
+        <td>0.5/2 (disagree)</td>
+        <td>borderline partial credit (1/2); script total sum mismatch</td>
+        <td>adjusted</td>
+        <td>adjust_marks → <strong>0.5</strong> — Pass 1 (1/2) vs Pass 2 (0.5/2) disagreement; awarding 0.5 under CAL-001.</td>
+      </tr>
+<tr>
+        <td><code>Student_13:Q22</code></td>
+        <td><span class="badge high">high</span></td>
+        <td>1/2 (conf 0.90)</td>
+        <td>1/2 (agree)</td>
+        <td>borderline partial credit (1/2)</td>
+        <td>approved</td>
+        <td>approve → <strong>1</strong> — Verified against scan and CAL-001.</td>
+      </tr>
+<tr>
+        <td><code>Student_13:Q33</code></td>
+        <td><span class="badge high">high</span></td>
+        <td>0/2 (conf 1.00)</td>
+        <td>0/2 (agree)</td>
+        <td>attempted short answer scored 0 (overconfidence check)</td>
+        <td>approved</td>
+        <td>approve → <strong>0</strong> — Verified against scan and CAL-001.</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <h2>Active Workspace Calibration Rules (MEMORY.md)</h2>
+  <ul><li><code>CAL-001</code> (scope: ALL): On 2-mark Short_Answer questions, award 0.5 partial credit when the student mentions a relevant core concept or keyword even if the full explanation is incomplete.</li></ul>
+
+  <h2>Top Class Misconceptions (Lowest-Scoring Questions)</h2>
+  <ul>
+    <li><strong>Q1</strong> (avg 0/1, 0%): Which of the following is an assumption of Linear Regression? (A. High multicollinearity | B. Little or no autocorrelati</li>
+    <li><strong>Q33</strong> (avg 0/2, 0%): Define Gradient Descent.</li>
+    <li><strong>Q30</strong> (avg 0.5/2, 25%): How are continuous attributes discretized? Give an example.</li>
+    <li><strong>Q35</strong> (avg 0.5/2, 25%): Explain how the Radial Basis Function (RBF) Kernel works in SVM.</li>
+    <li><strong>Q22</strong> (avg 1/2, 50%): Evaluation Case Study: A model (M1) achieves 99% accuracy on the training set but only 30% accuracy on the testing set. </li>
+    <li><strong>Q29</strong> (avg 1/2, 50%): Why is Data Normalization required for the K-Nearest Neighbors (K-NN) algorithm?</li>
+  </ul>
+</body>
+</html>
