@@ -1,0 +1,8 @@
+node_modules/
+dist/
+.env
+.env.local
+.state/
+.lobster-state*/
+runs/
+*.log

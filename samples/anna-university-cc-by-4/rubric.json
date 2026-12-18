@@ -1,0 +1,322 @@
+{
+  "examId": "anna-ds-exam-01",
+  "title": "Data Science Examination (Anna University CC BY 4.0 Sample)",
+  "totalMarks": 50,
+  "questions": [
+    {
+      "id": "Q1",
+      "number": 1,
+      "type": "MCQ",
+      "prompt": "Which of the following is an assumption of Linear Regression? (A. High multicollinearity | B. Little or no autocorrelation | C. Heteroscedasticity | D. All of the mentioned)",
+      "maxMarks": 1,
+      "correctAnswer": "B",
+      "markingCriteria": "Award 1 mark if the student selected option B (letter or matching option text). Award 0 marks otherwise."
+    },
+    {
+      "id": "Q2",
+      "number": 2,
+      "type": "MCQ",
+      "prompt": "In a perfectly fitted regression model, the sum of residuals (errors) should be: (A. Maximum | B. Minimum | C. Zero | D. Unknown)",
+      "maxMarks": 1,
+      "correctAnswer": "C",
+      "markingCriteria": "Award 1 mark if the student selected option C (letter or matching option text). Award 0 marks otherwise."
+    },
+    {
+      "id": "Q3",
+      "number": 3,
+      "type": "MCQ",
+      "prompt": "Which distance metric is specifically used for categorical variables or strings of equal length? (A. Hamming Distance | B. Euclidean Distance | C. Manhattan Distance | D. Minkowski Distance)",
+      "maxMarks": 1,
+      "correctAnswer": "A",
+      "markingCriteria": "Award 1 mark if the student selected option A (letter or matching option text). Award 0 marks otherwise."
+    },
+    {
+      "id": "Q4",
+      "number": 4,
+      "type": "MCQ",
+      "prompt": "Supervised learning can be split into which two main categories? (A. Classification | B. Regression | C. Both A & B | D. None of the mentioned)",
+      "maxMarks": 1,
+      "correctAnswer": "C",
+      "markingCriteria": "Award 1 mark if the student selected option C (letter or matching option text). Award 0 marks otherwise."
+    },
+    {
+      "id": "Q5",
+      "number": 5,
+      "type": "MCQ",
+      "prompt": "Which of the following is an ensemble learning method based on decision trees? (A. Support Vector Machine | B. Random Forest | C. K-Nearest Neighbors | D. Logistic Regression)",
+      "maxMarks": 1,
+      "correctAnswer": "B",
+      "markingCriteria": "Award 1 mark if the student selected option B (letter or matching option text). Award 0 marks otherwise."
+    },
+    {
+      "id": "Q6",
+      "number": 6,
+      "type": "MCQ",
+      "prompt": "The process of combining multiple classifiers to improve prediction (e.g., Bagging or Boosting) is called: (A. Voting | B. Clustering | C. Dimensionality Reduction | D. Feature Engineering)",
+      "maxMarks": 1,
+      "correctAnswer": "A",
+      "markingCriteria": "Award 1 mark if the student selected option A (letter or matching option text). Award 0 marks otherwise."
+    },
+    {
+      "id": "Q7",
+      "number": 7,
+      "type": "MCQ",
+      "prompt": "In a Confusion Matrix, what is the value of the error for a perfect classifier? (A. Zero | B. One | C. 0.5 | D. Depends on the dataset)",
+      "maxMarks": 1,
+      "correctAnswer": "A",
+      "markingCriteria": "Award 1 mark if the student selected option A (letter or matching option text). Award 0 marks otherwise."
+    },
+    {
+      "id": "Q8",
+      "number": 8,
+      "type": "MCQ",
+      "prompt": "Which visualization tool is most effective for identifying correlations between two continuous variables? (A. Bar Chart | B. Box Plot | C. Scatter Plot | D. Histogram)",
+      "maxMarks": 1,
+      "correctAnswer": "C",
+      "markingCriteria": "Award 1 mark if the student selected option C (letter or matching option text). Award 0 marks otherwise."
+    },
+    {
+      "id": "Q9",
+      "number": 9,
+      "type": "MCQ",
+      "prompt": "In a scatter plot, individual data observations are represented as: (A. Points | B. Lines | C. Bars | D. Areas)",
+      "maxMarks": 1,
+      "correctAnswer": "A",
+      "markingCriteria": "Award 1 mark if the student selected option A (letter or matching option text). Award 0 marks otherwise."
+    },
+    {
+      "id": "Q10",
+      "number": 10,
+      "type": "MCQ",
+      "prompt": "Which measure of central tendency is most sensitive to outliers? (A. Median | B. Mean | C. Mode | D. Range)",
+      "maxMarks": 1,
+      "correctAnswer": "B",
+      "markingCriteria": "Award 1 mark if the student selected option B (letter or matching option text). Award 0 marks otherwise."
+    },
+    {
+      "id": "Q11",
+      "number": 11,
+      "type": "MCQ",
+      "prompt": "In regression analysis, the output (dependent variable) is typically: (A. A category | B. A real number | C. A boolean | D. An image)",
+      "maxMarks": 1,
+      "correctAnswer": "B",
+      "markingCriteria": "Award 1 mark if the student selected option B (letter or matching option text). Award 0 marks otherwise."
+    },
+    {
+      "id": "Q12",
+      "number": 12,
+      "type": "MCQ",
+      "prompt": "The process of identifying the most relevant variables to use in a model is known as: (A. Data cleaning | B. Column dropping | C. Feature selection | D. Normalization)",
+      "maxMarks": 1,
+      "correctAnswer": "C",
+      "markingCriteria": "Award 1 mark if the student selected option C (letter or matching option text). Award 0 marks otherwise."
+    },
+    {
+      "id": "Q13",
+      "number": 13,
+      "type": "MCQ",
+      "prompt": "Which technique is used to predict a continuous numerical value? (A. Classification | B. Regression | C. Clustering | D. Association)",
+      "maxMarks": 1,
+      "correctAnswer": "B",
+      "markingCriteria": "Award 1 mark if the student selected option B (letter or matching option text). Award 0 marks otherwise."
+    },
+    {
+      "id": "Q14",
+      "number": 14,
+      "type": "MCQ",
+      "prompt": "Analysis that involves data points collected or recorded at specific time intervals is called: (A. Linear Analysis | B. Binary Analysis | C. Time Series | D. Discrete Analysis)",
+      "maxMarks": 1,
+      "correctAnswer": "C",
+      "markingCriteria": "Award 1 mark if the student selected option C (letter or matching option text). Award 0 marks otherwise."
+    },
+    {
+      "id": "Q15",
+      "number": 15,
+      "type": "MCQ",
+      "prompt": "Which of the following is actually a classification algorithm despite its name? (A. Linear Regression | B. Logistic Regression | C. Multiple Regression | D. Polynomial Regression)",
+      "maxMarks": 1,
+      "correctAnswer": "B",
+      "markingCriteria": "Award 1 mark if the student selected option B (letter or matching option text). Award 0 marks otherwise."
+    },
+    {
+      "id": "Q16",
+      "number": 16,
+      "type": "MCQ",
+      "prompt": "Hyperparameters are best described as: (A. Data labels | B. Input features | C. Parameters of the ML algorithm set before training | D. The final weights of a model)",
+      "maxMarks": 1,
+      "correctAnswer": "C",
+      "markingCriteria": "Award 1 mark if the student selected option C (letter or matching option text). Award 0 marks otherwise."
+    },
+    {
+      "id": "Q17",
+      "number": 17,
+      "type": "MCQ",
+      "prompt": "(True/False): Logistic regression is used for predicting continuous outcomes. (A. True | B. False)",
+      "maxMarks": 1,
+      "correctAnswer": "B",
+      "markingCriteria": "Award 1 mark if the student selected option B (letter or matching option text). Award 0 marks otherwise."
+    },
+    {
+      "id": "Q18",
+      "number": 18,
+      "type": "MCQ",
+      "prompt": "In a confusion matrix, where are the 'Correct Predictions' located? (A. In the first row | B. In the upper diagonal | C. Along the main diagonal | D. In the last column)",
+      "maxMarks": 1,
+      "correctAnswer": "C",
+      "markingCriteria": "Award 1 mark if the student selected option C (letter or matching option text). Award 0 marks otherwise."
+    },
+    {
+      "id": "Q19",
+      "number": 19,
+      "type": "MCQ",
+      "prompt": "What is the formula for Precision? (A. TP / (TP + FN) | B. TP / (TP + FP) | C. TN / (TN + FP) | D. (TP + TN) / Total)",
+      "maxMarks": 1,
+      "correctAnswer": "B",
+      "markingCriteria": "Award 1 mark if the student selected option B (letter or matching option text). Award 0 marks otherwise."
+    },
+    {
+      "id": "Q20",
+      "number": 20,
+      "type": "MCQ",
+      "prompt": "In Support Vector Machines (SVM), the data points closest to the hyperplane that help define the margin are called: (A. Outliers | B. Support vectors | C. Clusters | D. Centroids)",
+      "maxMarks": 1,
+      "correctAnswer": "B",
+      "markingCriteria": "Award 1 mark if the student selected option B (letter or matching option text). Award 0 marks otherwise."
+    },
+    {
+      "id": "Q21",
+      "number": 21,
+      "type": "Short_Answer",
+      "prompt": "Define Supervised Learning.",
+      "maxMarks": 2,
+      "correctAnswer": "A type of ML where the model is trained on labeled data with known inputs and outputs.",
+      "markingCriteria": "Award 2 marks for a complete, conceptually accurate answer covering the key points; 1 mark for a partially correct answer; 0.5 marks for minimal relevant mention; 0 marks if blank or incorrect."
+    },
+    {
+      "id": "Q22",
+      "number": 22,
+      "type": "Short_Answer",
+      "prompt": "Evaluation Case Study: A model (M1) achieves 99% accuracy on the training set but only 30% accuracy on the testing set. What is happening to this model?",
+      "maxMarks": 2,
+      "correctAnswer": "Overfitting; the model has memorized the training data but failed to generalize.",
+      "markingCriteria": "Award 2 marks for a complete, conceptually accurate answer covering the key points; 1 mark for a partially correct answer; 0.5 marks for minimal relevant mention; 0 marks if blank or incorrect."
+    },
+    {
+      "id": "Q23",
+      "number": 23,
+      "type": "Short_Answer",
+      "prompt": "What is Regression Analysis?",
+      "maxMarks": 2,
+      "correctAnswer": "A statistical process for estimating the relationships between a dependent variable and one or more independent variables.",
+      "markingCriteria": "Award 2 marks for a complete, conceptually accurate answer covering the key points; 1 mark for a partially correct answer; 0.5 marks for minimal relevant mention; 0 marks if blank or incorrect."
+    },
+    {
+      "id": "Q24",
+      "number": 24,
+      "type": "Short_Answer",
+      "prompt": "List and elucidate two major challenges in Machine Learning.",
+      "maxMarks": 2,
+      "correctAnswer": "Data quality/missing values, overfitting/underfitting, data collection, or time consumption.",
+      "markingCriteria": "Award 2 marks for a complete, conceptually accurate answer covering the key points; 1 mark for a partially correct answer; 0.5 marks for minimal relevant mention; 0 marks if blank or incorrect."
+    },
+    {
+      "id": "Q25",
+      "number": 25,
+      "type": "Short_Answer",
+      "prompt": "List any two major real-world applications of Data Science.",
+      "maxMarks": 2,
+      "correctAnswer": "Healthcare/disease prediction, Finance/fraud detection, E-commerce recommendation systems.",
+      "markingCriteria": "Award 2 marks for a complete, conceptually accurate answer covering the key points; 1 mark for a partially correct answer; 0.5 marks for minimal relevant mention; 0 marks if blank or incorrect."
+    },
+    {
+      "id": "Q26",
+      "number": 26,
+      "type": "Short_Answer",
+      "prompt": "Distinguish between Structured and Semi-structured data.",
+      "maxMarks": 2,
+      "correctAnswer": "Structured is organized in rows/columns (SQL, Excel); Semi-structured has some markers but isn't in a grid (JSON, XML, HTML).",
+      "markingCriteria": "Award 2 marks for a complete, conceptually accurate answer covering the key points; 1 mark for a partially correct answer; 0.5 marks for minimal relevant mention; 0 marks if blank or incorrect."
+    },
+    {
+      "id": "Q27",
+      "number": 27,
+      "type": "Short_Answer",
+      "prompt": "Describe methods used to detect and handle outliers in a dataset.",
+      "maxMarks": 2,
+      "correctAnswer": "Detection: Z-score, IQR, Scatter plots, Box plots. Handling: Trimming, Capping, or Imputation.",
+      "markingCriteria": "Award 2 marks for a complete, conceptually accurate answer covering the key points; 1 mark for a partially correct answer; 0.5 marks for minimal relevant mention; 0 marks if blank or incorrect."
+    },
+    {
+      "id": "Q28",
+      "number": 28,
+      "type": "Short_Answer",
+      "prompt": "What is Data Pre-processing?",
+      "maxMarks": 2,
+      "correctAnswer": "The steps taken to clean and transform raw data into a format suitable for a machine learning model.",
+      "markingCriteria": "Award 2 marks for a complete, conceptually accurate answer covering the key points; 1 mark for a partially correct answer; 0.5 marks for minimal relevant mention; 0 marks if blank or incorrect."
+    },
+    {
+      "id": "Q29",
+      "number": 29,
+      "type": "Short_Answer",
+      "prompt": "Why is Data Normalization required for the K-Nearest Neighbors (K-NN) algorithm?",
+      "maxMarks": 2,
+      "correctAnswer": "K-NN is distance-based; features with larger scales will dominate the distance calculation if not normalized.",
+      "markingCriteria": "Award 2 marks for a complete, conceptually accurate answer covering the key points; 1 mark for a partially correct answer; 0.5 marks for minimal relevant mention; 0 marks if blank or incorrect."
+    },
+    {
+      "id": "Q30",
+      "number": 30,
+      "type": "Short_Answer",
+      "prompt": "How are continuous attributes discretized? Give an example.",
+      "maxMarks": 2,
+      "correctAnswer": "By grouping values into bins or intervals, e.g., turning ages 1-100 into 'Child,' 'Adult,' 'Senior.'",
+      "markingCriteria": "Award 2 marks for a complete, conceptually accurate answer covering the key points; 1 mark for a partially correct answer; 0.5 marks for minimal relevant mention; 0 marks if blank or incorrect."
+    },
+    {
+      "id": "Q31",
+      "number": 31,
+      "type": "Short_Answer",
+      "prompt": "What does the 'K' represent in the K-Means clustering algorithm?",
+      "maxMarks": 2,
+      "correctAnswer": "The predefined number of clusters or groups the data will be divided into.",
+      "markingCriteria": "Award 2 marks for a complete, conceptually accurate answer covering the key points; 1 mark for a partially correct answer; 0.5 marks for minimal relevant mention; 0 marks if blank or incorrect."
+    },
+    {
+      "id": "Q32",
+      "number": 32,
+      "type": "Short_Answer",
+      "prompt": "Name three common Hyperparameters in Machine Learning algorithms.",
+      "maxMarks": 2,
+      "correctAnswer": "K in K-NN, Learning Rate, Number of Estimators/Trees, Max Depth, or Batch Size.",
+      "markingCriteria": "Award 2 marks for a complete, conceptually accurate answer covering the key points; 1 mark for a partially correct answer; 0.5 marks for minimal relevant mention; 0 marks if blank or incorrect."
+    },
+    {
+      "id": "Q33",
+      "number": 33,
+      "type": "Short_Answer",
+      "prompt": "Define Gradient Descent.",
+      "maxMarks": 2,
+      "correctAnswer": "An optimization algorithm used to minimize the cost function by iteratively moving toward the steepest descent.",
+      "markingCriteria": "Award 2 marks for a complete, conceptually accurate answer covering the key points; 1 mark for a partially correct answer; 0.5 marks for minimal relevant mention; 0 marks if blank or incorrect."
+    },
+    {
+      "id": "Q34",
+      "number": 34,
+      "type": "Short_Answer",
+      "prompt": "Classifier Comparison: Compare three SVM classifiers based on their margins and boundaries.",
+      "maxMarks": 2,
+      "correctAnswer": "Discussion on maximizing the margin and ensuring no data points fall within the 'gutter' or margin.",
+      "markingCriteria": "Award 2 marks for a complete, conceptually accurate answer covering the key points; 1 mark for a partially correct answer; 0.5 marks for minimal relevant mention; 0 marks if blank or incorrect."
+    },
+    {
+      "id": "Q35",
+      "number": 35,
+      "type": "Short_Answer",
+      "prompt": "Explain how the Radial Basis Function (RBF) Kernel works in SVM.",
+      "maxMarks": 2,
+      "correctAnswer": "It transforms data into a higher-dimensional space to find a non-linear decision boundary.",
+      "markingCriteria": "Award 2 marks for a complete, conceptually accurate answer covering the key points; 1 mark for a partially correct answer; 0.5 marks for minimal relevant mention; 0 marks if blank or incorrect."
+    }
+  ]
+}

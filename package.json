@@ -1,0 +1,47 @@
+{
+  "name": "gradeclaw",
+  "version": "0.1.0",
+  "description": "Standalone OpenClaw exam-grading and teacher-review workflow with PII guardrails, second-pass crosscheck, rubric calibration memory, and Lobster resumable checkpoints.",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "vitest run --config ./vitest.config.ts",
+    "plugin:validate": "npm run build && openclaw plugins validate --entry ./dist/plugin/index.js"
+  },
+  "files": [
+    "dist",
+    "openclaw.plugin.json",
+    "pipelines",
+    "skills",
+    "README.md",
+    "LICENSE"
+  ],
+  "peerDependencies": {
+    "openclaw": ">=2026.5.17"
+  },
+  "dependencies": {
+    "typebox": "^1.1.38"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "openclaw": "^2026.12.15",
+    "typescript": "7.0.2",
+    "vitest": "^3.2.0"
+  },
+  "openclaw": {
+    "extensions": [
+      "./dist/plugin/index.js"
+    ],
+    "compat": {
+      "pluginApi": ">=2026.5.17"
+    },
+    "build": {
+      "openclawVersion": "2026.12.15"
+    }
+  },
+  "allowScripts": {
+    "esbuild": true,
+    "openclaw": true
+  }
+}

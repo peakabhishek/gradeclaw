@@ -1,0 +1,40 @@
+{
+  "id": "gradeclaw",
+  "name": "GradeClaw",
+  "description": "Exam-grading and teacher-review workflow for OpenClaw with PII guardrails, second-pass crosscheck, rubric calibration memory, and Lobster checkpoints.",
+  "version": "0.1.0",
+  "configSchema": {
+    "type": "object",
+    "additionalProperties": false,
+    "properties": {
+      "workspaceDir": {
+        "type": "string",
+        "description": "OpenClaw workspace directory holding MEMORY.md and memory/YYYY-MM-DD-grading.md."
+      },
+      "maxModelCallsPerBatch": {
+        "type": "number",
+        "description": "Maximum vision model calls permitted per batch."
+      },
+      "maxCostUsdPerBatch": {
+        "type": "number",
+        "description": "Maximum estimated USD spend permitted per batch."
+      },
+      "model": {
+        "type": "string",
+        "description": "Default vision model identifier (defaults to gemini-3.1-flash-lite)."
+      }
+    }
+  },
+  "activation": {
+    "onStartup": true
+  },
+  "contracts": {
+    "tools": [
+      "exam_ingest",
+      "exam_grade_script",
+      "exam_crosscheck",
+      "exam_review_queue",
+      "exam_export_report"
+    ]
+  }
+}
