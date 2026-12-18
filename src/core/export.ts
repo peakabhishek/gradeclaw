@@ -7,6 +7,7 @@ import { loadCalibrationRules } from "./memory.js";
 import type { ExportArtifacts } from "./types.js";
 
 export type ExportBlockReason =
+  | "ungraded_scripts"
   | "crosscheck_not_done"
   | "teacher_not_approved"
   | "high_priority_flags_pending";
@@ -49,6 +50,9 @@ export function exportBatchReport(input: ExportInput): ExportArtifacts {
 
   const state = loadBatchState(batchDir);
   const rubric = loadRubric(state.manifest.rubricPath);
+  const ungradedScripts = state.manifest.scripts
+    .filter((s) => !state.grades[s.scriptId])
+    .map((s) => s.scriptId);
   const flags = state.crosscheck?.flags ?? [];
   const pendingHigh = flags.filter((f) => f.priority === "high" && f.status === "pending");
   const crosscheckDone = state.crosscheckDone === true && Boolean(state.crosscheck);
@@ -58,6 +62,10 @@ export function exportBatchReport(input: ExportInput): ExportArtifacts {
   // and zero pending high-priority flags.
   const reasons: ExportBlockReason[] = [];
   const messages: string[] = [];
+  if (ungradedScripts.length > 0) {
+    reasons.push("ungraded_scripts");
+    messages.push(`${ungradedScripts.length} ingested script(s) have not been graded yet (${ungradedScripts.join(", ")})`);
+  }
   if (!crosscheckDone) {
     reasons.push("crosscheck_not_done");
     messages.push("crosscheck has not completed");
@@ -78,6 +86,7 @@ export function exportBatchReport(input: ExportInput): ExportArtifacts {
       reasons,
       crosscheckDone,
       teacherApproved,
+      ungradedScripts,
       pendingHighPriorityIds: ids,
     });
     throw new ExportBlockedError(`Export blocked: ${messages.join("; ")}.`, ids, reasons);

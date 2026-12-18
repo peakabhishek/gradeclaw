@@ -26,6 +26,6 @@ steps:
     stdin: $crosscheck.stdout
     approval: required
   - id: export
-    command: "node dist/cli/step-export.js"
+    command: "node dist/cli/step-export.js --from-lobster-approval"
     stdin: $review.stdout
     condition: $review.approved

@@ -311,8 +311,8 @@ describe("Lobster CLI path writes the same core audit trail", () => {
         provider: "mock",
       }),
     };
-    const run = (script: string, stdin?: unknown) =>
-      execFileSync("node", [resolve("dist/cli", script)], {
+    const run = (script: string, stdin?: unknown, extraArgs: string[] = []) =>
+      execFileSync("node", [resolve("dist/cli", script), ...extraArgs], {
         env,
         input: stdin === undefined ? "" : JSON.stringify(stdin),
         encoding: "utf8",
@@ -323,12 +323,16 @@ describe("Lobster CLI path writes the same core audit trail", () => {
     const review = JSON.parse(run("step-review-queue.js", cc));
     expect(review.crosscheckDone ?? true).toBe(true);
 
-    // Export before teacher approval must fail even though the CLI path is used.
-    expect(() => run("step-export.js", review)).toThrow();
+    // Export before teacher approval must fail even with --from-lobster-approval while flags are pending.
+    expect(() => run("step-export.js", review, ["--from-lobster-approval"])).toThrow();
 
     resolveHighFlags(batchDir);
-    // Simulated Lobster resume --approve yes: step-export records the approval, then exports.
-    const exported = JSON.parse(run("step-export.js", review));
+    // Direct shell invocation WITHOUT --from-lobster-approval must STILL refuse export on an unapproved batch.
+    expect(() => run("step-export.js", review)).toThrow();
+    expect(loadBatchState(batchDir).teacherApproved).toBe(false);
+
+    // Simulated Lobster resume --approve yes (passes --from-lobster-approval): records approval, then exports.
+    const exported = JSON.parse(run("step-export.js", review, ["--from-lobster-approval"]));
     expect(existsSync(exported.reportHtmlPath)).toBe(true);
 
     const audit = readAudit(batchDir);
@@ -339,4 +343,33 @@ describe("Lobster CLI path writes the same core audit trail", () => {
     expect(audit.every((e) => e.source === "core")).toBe(true);
     expect(audit.find((e) => e.event === "teacher_batch_approved")?.via).toBe("lobster_resume");
   }, 60000);
+});
+
+describe("Partial-batch export blocking", () => {
+  it("refuses export with reason ungraded_scripts when 2 scripts are ingested but only 1 is graded", async () => {
+    const tmp = makeTempDir("gradeclaw-partial-");
+    const batchDir = join(tmp, "batch");
+    ingestBatch({
+      batchDir,
+      scriptsDir: SAMPLE_ROOT,
+      rubricPath: SAMPLE_RUBRIC,
+      workspaceDir: join(tmp, "ws"),
+      scriptFilter: ["Student_1", "Student_13"],
+    });
+    const adapter = new MockVisionAdapter();
+    // Grade ONLY Student_1 (leave Student_13 ungraded)
+    await gradeSingleScript({ batchDir, scriptId: "Student_1", adapter });
+    await runCrosscheck({ batchDir, adapter });
+    resolveHighFlags(batchDir);
+    approveBatch({ batchDir });
+
+    try {
+      exportBatchReport({ batchDir });
+      throw new Error("expected ExportBlockedError");
+    } catch (err) {
+      expect(err).toBeInstanceOf(ExportBlockedError);
+      expect((err as ExportBlockedError).reasons).toContain("ungraded_scripts");
+    }
+    expect(existsSync(join(batchDir, "exports"))).toBe(false);
+  });
 });
